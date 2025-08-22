@@ -1,8 +1,7 @@
 #  SQL Server Data Integration & Automation Project 
 
 ##  Project Overview
-This project was completed as part of **INFO310 – Advanced Database Management (2024)**.  
-It demonstrates advanced skills in **data cleaning, database integration, T-SQL automation, and relational modelling**.
+This project demonstrates advanced skills in **data cleaning, database integration, T-SQL automation, and relational modelling**.
 
 ---
 
@@ -36,5 +35,5 @@ It demonstrates advanced skills in **data cleaning, database integration, T-SQL 
 
 ---
 
-## 📄 License
+##  License
 This project is for academic and learning purposes.  
